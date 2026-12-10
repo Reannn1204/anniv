@@ -154,7 +154,7 @@ function petal(){
   setTimeout(function(){p.remove()},12500);
 }
 var timer;
-var AUDIO_SRC="";
+var AUDIO_SRC="lagu.mp3";
 var bgm=document.getElementById('bgm'),mbtn=document.getElementById('mbtn');
 if(AUDIO_SRC){bgm.src=AUDIO_SRC;mbtn.hidden=false}
 mbtn.addEventListener('click',function(){if(bgm.paused){bgm.play();mbtn.textContent='🎵'}else{bgm.pause();mbtn.textContent='🔇'}});
